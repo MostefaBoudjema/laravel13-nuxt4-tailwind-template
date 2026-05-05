@@ -204,7 +204,7 @@ const confirmDeleteUser = async () => {
           <UiButton variant="secondary" size="md" @click="refresh">
             <fa icon="sync" :class="{ 'animate-spin': pending }" />
           </UiButton>
-          <UiButton variant="primary" size="md" @click="openAddDrawer">
+          <UiButton v-if="$can('create', 'User')" variant="primary" size="md" @click="openAddDrawer">
             <fa icon="plus" />
             {{ t('add_user') }}
           </UiButton>
@@ -285,11 +285,11 @@ const confirmDeleteUser = async () => {
             </td>
             <td :class="cellClass" class="!px-8 !py-6">
               <div class="flex items-center gap-4">
-                <UiButton variant="ghost" size="sm" @click="openEditDrawer(user)">
+                <UiButton v-if="$can('update', 'User')" variant="ghost" size="sm" @click="openEditDrawer(user)">
                   <fa icon="edit" />
                 </UiButton>
                 <UiButton
-                  v-if="auth.user?.id !== user.id"
+                  v-if="auth.user?.id !== user.id && $can('delete', 'User')"
                   variant="ghost"
                   size="sm"
                   @click="requestDeleteUser(user.id)"

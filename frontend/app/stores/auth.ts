@@ -1,4 +1,6 @@
 import { defineStore } from 'pinia'
+import { defineAbilitiesFor } from '~/utils/abilities'
+import { createMongoAbility } from '@casl/ability'
 
 interface User {
   id: number
@@ -15,6 +17,12 @@ export const useAuthStore = defineStore('auth', () => {
     sameSite: 'lax',
   })
   const api = useApi()
+  const ability = createMongoAbility()
+
+  watch(user, (newUser) => {
+    const rules = defineAbilitiesFor(newUser).rules
+    ability.update(rules)
+  }, { immediate: true, deep: true })
 
   const isAuthenticated = computed(() => !!token.value && !!user.value)
   const isAdmin = computed(() => user.value?.roles.includes('admin') || false)
@@ -82,6 +90,7 @@ export const useAuthStore = defineStore('auth', () => {
     setUser,
     logout,
     hasPermission,
-    hasRole
+    hasRole,
+    ability
   }
 })
