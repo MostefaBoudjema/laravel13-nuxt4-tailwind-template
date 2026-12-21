@@ -8,7 +8,7 @@ A lightweight SaaS starter template built with a modern **API + SPA architecture
 
 ## Backend
 
-* Laravel 12 (REST API only)
+* Laravel 13 (REST API only)
 * MySQL
 * Laravel Sanctum (API authentication)
 * Spatie Laravel Permission

@@ -5,12 +5,20 @@ export default defineNuxtConfig({
   },
   compatibilityDate: '2026-03-14',
 
-  modules: [
-    '@pinia/nuxt',
-    '@nuxtjs/tailwindcss',
-    '@nuxtjs/i18n',
-    '@nuxtjs/color-mode'
-  ],
+  modules: ['@pinia/nuxt', '@nuxtjs/tailwindcss', '@nuxtjs/i18n', '@nuxtjs/color-mode', 'shadcn-nuxt'],
+
+  shadcn: {
+    /**
+     * Prefix for all the imported component.
+     * @default "Ui"
+     */
+    prefix: 'Ui',
+    /**
+     * Directory that the component lives in.
+     * @default "@/components/ui"
+     */
+    componentDir: '@/components/ui'
+  },
 
   i18n: {
     locales: [

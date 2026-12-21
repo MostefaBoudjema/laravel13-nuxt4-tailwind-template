@@ -17,7 +17,7 @@ const features = [
   { 
     icon: 'zap', 
     title: 'Nitro Performance', 
-    desc: 'Server-side rendering with Nuxt 4 and high-speed API with Laravel 12.',
+    desc: 'Server-side rendering with Nuxt 4 and high-speed API with Laravel 13.',
     gradient: 'from-indigo-500 to-violet-500'
   },
   { 
@@ -119,7 +119,7 @@ onMounted(() => {
         <div class="badge-animate inline-flex items-center gap-3 px-5 py-2.5 rounded-full bg-white/5 border border-white/10 backdrop-blur-sm mb-10">
           <span class="flex h-2.5 w-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
           <span class="text-sm font-semibold text-white/80 tracking-wide">{{ t('new_v2_launch') || 'v2.0 Now Available' }}</span>
-          <fa icon="sparkles" class="text-amber-400 text-sm" />
+          <fa icon="wand-magic-sparkles" class="text-amber-400 text-sm" />
         </div>
 
         <!-- Main Title -->
@@ -136,7 +136,7 @@ onMounted(() => {
 
         <!-- Subtitle -->
         <p class="subtitle-animate text-lg sm:text-xl lg:text-2xl text-white/60 max-w-3xl mx-auto mb-12 leading-relaxed font-light">
-          {{ t('hero_description') || 'The ultimate SaaS starter kit powered by Laravel 12 and Nuxt 4. Launch your next big idea with enterprise-grade security and stunning design.' }}
+          {{ t('hero_description') || 'The ultimate SaaS starter kit powered by Laravel 13 and Nuxt 4. Launch your next big idea with enterprise-grade security and stunning design.' }}
         </p>
 
         <!-- CTA Buttons -->

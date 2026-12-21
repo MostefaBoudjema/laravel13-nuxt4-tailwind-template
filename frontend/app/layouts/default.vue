@@ -131,7 +131,7 @@ const handleLogout = async () => {
       </transition>
     </nav>
 
-    <main class="w-full mx-auto px-4 py-12">
+    <main class="w-full mx-auto">
       <slot />
     </main>
 

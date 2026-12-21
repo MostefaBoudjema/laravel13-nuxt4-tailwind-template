@@ -28,7 +28,9 @@ import {
   faPlay,
   faZap,
   faLayerGroup,
-  faThLarge
+  faThLarge,
+  faGlobe,
+  faWandMagicSparkles
 } from '@fortawesome/free-solid-svg-icons'
 
 // This is important, we are going to let Nuxt handle the CSS
@@ -62,7 +64,9 @@ library.add(
   faPlay,
   faZap,
   faLayerGroup,
-  faThLarge
+  faThLarge,
+  faGlobe,
+  faWandMagicSparkles
 )
 
 export default defineNuxtPlugin((nuxtApp) => {

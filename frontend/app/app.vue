@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { useAuthStore } from '~/stores/auth'
+import UiGlobalLoading from '~/components/ui/GlobalLoading.vue'
 
 const auth = useAuthStore()
 
@@ -14,7 +15,7 @@ if (auth.token && !auth.user) {
   <div>
     <UiGlobalLoading />
     <ClientOnly>
-      <UiToaster />
+      <UiSonner />
     </ClientOnly>
     <NuxtLayout>
       <NuxtPage />
