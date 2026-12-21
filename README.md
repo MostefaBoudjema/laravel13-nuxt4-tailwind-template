@@ -19,8 +19,8 @@ A lightweight SaaS starter template built with a modern **API + SPA architecture
 * Nuxt 4 (SPA mode)
 * TypeScript
 * Pinia
-* TailwindCSS
-* Nuxt i18n (English / French)
+* TailwindCSS v4.3
+* Nuxt i18n (English / French / Arabic)
 * GSAP animations
 * FontAwesome 6
 * Dark / Light mode
